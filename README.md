@@ -139,7 +139,7 @@ You can open the following file types:
 
 ### Fit frame over image (Wrap)
 
-- **⌘ + Shift + W**
+- **⌘ + Shift + W** 
 
 ### Insert smooth node
 
