@@ -21,7 +21,7 @@ This repository includes prebuilt releases for **macOS**, **Linux**, and **Windo
 
 1 - Install dependencies using [Homebrew](https://brew.sh):
 ```bash
-brew install glfw glew little-cms2
+brew install glfw glew
 ```
 
 2 - Download and install ImgScene
@@ -136,10 +136,6 @@ You can open the following file types:
 
 - **P** → Toggle
 - **⌘ + Shift + F** → Reset path to frame bounds
-
-### Fit frame over image (Wrap)
-
-- **⌘ + Shift + W** 
 
 ### Insert smooth node
 
